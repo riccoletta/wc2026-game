@@ -1,0 +1,45 @@
+{
+  "name": "wc2026-game",
+  "version": "0.1.0",
+  "private": true,
+  "description": "World Cup 2026 prediction game: bucket picks, group predictions and knockout brackets, scored live. Next.js + Supabase.",
+  "license": "MIT",
+  "author": "Riccardo Coletta",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/riccoletta/wc-uv.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "api:probe": "node --env-file=.env scripts/probe-api.mjs",
+    "football-data:probe": "node --env-file=.env scripts/probe-football-data.mjs",
+    "football-data:sync:dry": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --env-file=.env scripts/football-data-sync-dry-run.mjs",
+    "bucket:sim": "tsx scripts/bucket-sim.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.45.4",
+    "next": "14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.15",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "tsx": "^4.23.0",
+    "typescript": "^5.6.3",
+    "vitest": "^4.1.9"
+  }
+}
